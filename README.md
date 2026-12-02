@@ -110,6 +110,10 @@ pytest
 - 📄 [Instrucciones oficiales de Hasbro (PDF)](https://www.hasbro.com/common/instruct/battleship.pdf)
 - 🎯 [Jugar online](http://es.battleship-game.org/)
 
+
+## In short (English)
+
+**Hundir la flota** (Battleship) is a terminal game against the computer, written in Python and NumPy: two 10x10 boards, 6 ships placed at random, the player chooses a row and a column and the computer shoots at random; a hit earns another shot. The code is organised in functions (`utils.py`) with the game loop in `main.py`, uppercase constants, docstrings, input validation and automated tests with pytest. Play with `python main.py` after installing `requirements.txt`; run the tests with `pytest`.
 ---
 
 **Sheila Albarrán García** · [LinkedIn](https://www.linkedin.com/in/sheila-albarr%C3%A1n-garc%C3%ADa-77a861345/) · [GitHub](https://github.com/Sheilalbgar)
